@@ -20,4 +20,8 @@ def username(message):
         "\nسيتم ربط خدمة بيانات فورتنايت لاحقاً."
     )
 
-bot.infinity_polling()
+
+bot.remove_webhook()
+import time
+time.sleep(2)
+bot.infinity_polling(skip_pending=True)
